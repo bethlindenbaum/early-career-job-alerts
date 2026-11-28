@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-28T18:28:44.586Z",
-  "healthy": 27,
-  "errors": 8,
+  "checkedAt": "2026-11-28T23:52:06.147Z",
+  "healthy": 28,
+  "errors": 7,
   "sources": [
     {
       "company": "Adobe",
@@ -58,8 +58,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 888,
-      "checkedAt": "2026-11-28T18:27:59.290Z"
+      "jobCount": 889,
+      "checkedAt": "2026-11-28T23:51:07.454Z"
     },
     {
       "company": "Datadog",
@@ -223,10 +223,9 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-11-28T18:28:44.504Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-11-28T23:51:07.250Z"
     },
     {
       "company": "Uber",
