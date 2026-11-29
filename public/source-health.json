@@ -1,21 +1,22 @@
 {
-  "checkedAt": "2026-11-29T04:13:07.035Z",
-  "healthy": 28,
-  "errors": 7,
+  "checkedAt": "2026-11-29T13:25:04.612Z",
+  "healthy": 27,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-11-29T04:12:24.766Z"
+      "status": "error",
+      "message": "Adobe: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-11-29T13:25:04.496Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 171,
-      "checkedAt": "2026-11-29T04:12:24.196Z"
+      "jobCount": 170,
+      "checkedAt": "2026-11-29T13:24:09.408Z"
     },
     {
       "company": "Aquatic Capital Management",
