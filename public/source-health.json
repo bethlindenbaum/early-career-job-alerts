@@ -1,22 +1,21 @@
 {
-  "checkedAt": "2026-11-28T23:52:06.147Z",
+  "checkedAt": "2026-11-29T04:13:07.035Z",
   "healthy": 28,
   "errors": 7,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "error",
-      "message": "Adobe: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-11-28T18:28:44.504Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-11-29T04:12:24.766Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 174,
-      "checkedAt": "2026-11-28T18:27:58.042Z"
+      "jobCount": 171,
+      "checkedAt": "2026-11-29T04:12:24.196Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -223,9 +222,10 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-11-28T23:51:07.250Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-11-29T04:13:06.973Z"
     },
     {
       "company": "Uber",
