@@ -1,6 +1,40 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-3c7c3754426016312f5c3edfbadef5c850eb6556",
+      "company": "Northrop Grumman",
+      "title": "Associate Embedded Software Engineer 🇺🇸",
+      "location": "Roy, UT",
+      "url": "https://go.vansh.nyc/1MN?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-01T02:45:35.146Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "efb974a7-e7b1-4e40-8acf-563b81fe6fbc",
+      "status": "review",
+      "discoveredAt": "2026-12-01T02:46:35.727Z"
+    },
+    {
+      "externalId": "markdown-1311527c8f4bf9e427b7338b02f42d96ec856ac8",
+      "company": "Northrop Grumman",
+      "title": "New Grad 2027: Software Engineer 🇺🇸",
+      "location": "Dulles, VA",
+      "url": "https://go.vansh.nyc/1Ng?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-01T02:45:35.146Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "2e9e089f-b225-4dfb-9c0f-c7f7f828d4af",
+      "status": "review",
+      "discoveredAt": "2026-12-01T02:46:35.727Z"
+    },
+    {
       "externalId": "markdown-fcedc78ebc4c82e9f037bbd7a50cf3695505ebd8",
       "company": "Two Sigma",
       "title": "Quantitative Trader",
@@ -10244,7 +10278,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-11-26T02:14:51.109Z",
+  "lastScanAt": "2026-12-01T02:46:35.794Z",
   "lastDigestAt": "2026-11-14T23:31:53.926Z",
   "delivery": {
     "smsConfigured": true,
