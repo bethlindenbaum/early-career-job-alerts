@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-a7db34d9-f7ad-41d3-b0cf-f7376b93efe7",
+      "company": "NVIDIA",
+      "title": "Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928",
+      "description": "New Grad explicit",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-11-30",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "7c293c1c-98c3-4af0-8542-1ff79c87cbee",
+      "status": "review",
+      "discoveredAt": "2026-12-01T19:57:00.051Z"
+    },
+    {
       "externalId": "markdown-3c7c3754426016312f5c3edfbadef5c850eb6556",
       "company": "Northrop Grumman",
       "title": "Associate Embedded Software Engineer 🇺🇸",
@@ -10278,7 +10294,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-01T02:46:35.794Z",
+  "lastScanAt": "2026-12-01T19:57:00.118Z",
   "lastDigestAt": "2026-11-14T23:31:53.926Z",
   "delivery": {
     "smsConfigured": true,
