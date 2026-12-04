@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T09:16:42.868Z",
+  "checkedAt": "2026-12-04T18:01:02.825Z",
   "healthy": 27,
   "errors": 8,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 198,
-      "checkedAt": "2026-12-04T09:15:43.076Z"
+      "jobCount": 197,
+      "checkedAt": "2026-12-04T17:59:48.939Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,8 +44,8 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 540,
-      "checkedAt": "2026-12-04T09:15:43.648Z"
+      "jobCount": 537,
+      "checkedAt": "2026-12-04T17:59:49.964Z"
     },
     {
       "company": "Cursor",
@@ -66,15 +66,15 @@
       "company": "Datadog",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 387,
-      "checkedAt": "2026-12-03T17:35:14.342Z"
+      "jobCount": 390,
+      "checkedAt": "2026-12-04T17:59:49.351Z"
     },
     {
       "company": "Dropbox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 73,
-      "checkedAt": "2026-12-04T09:15:43.276Z"
+      "jobCount": 76,
+      "checkedAt": "2026-12-04T17:59:48.973Z"
     },
     {
       "company": "Epic Games",
@@ -94,15 +94,15 @@
       "company": "IMC Trading",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 143,
-      "checkedAt": "2026-12-04T09:15:43.171Z"
+      "jobCount": 142,
+      "checkedAt": "2026-12-04T17:59:48.826Z"
     },
     {
       "company": "Jane Street",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 222,
-      "checkedAt": "2026-12-04T09:15:43.227Z"
+      "jobCount": 223,
+      "checkedAt": "2026-12-04T17:59:48.933Z"
     },
     {
       "company": "LinkedIn",
@@ -116,15 +116,15 @@
       "company": "Lucid Software",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 21,
-      "checkedAt": "2026-12-02T15:51:10.978Z"
+      "jobCount": 19,
+      "checkedAt": "2026-12-04T17:59:48.671Z"
     },
     {
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 143,
-      "checkedAt": "2026-12-04T09:15:43.206Z"
+      "jobCount": 147,
+      "checkedAt": "2026-12-04T17:59:49.014Z"
     },
     {
       "company": "Medtronic",
@@ -153,8 +153,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 428,
-      "checkedAt": "2026-12-04T09:15:45.146Z"
+      "jobCount": 430,
+      "checkedAt": "2026-12-04T17:59:49.469Z"
     },
     {
       "company": "Nintendo",
@@ -175,8 +175,8 @@
       "company": "Notion",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 177,
-      "checkedAt": "2026-12-04T09:15:43.411Z"
+      "jobCount": 175,
+      "checkedAt": "2026-12-04T17:59:49.212Z"
     },
     {
       "company": "NVIDIA",
@@ -190,15 +190,15 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 885,
-      "checkedAt": "2026-12-04T09:15:43.821Z"
+      "jobCount": 882,
+      "checkedAt": "2026-12-04T17:59:50.185Z"
     },
     {
       "company": "Palantir",
       "type": "lever",
       "status": "healthy",
-      "jobCount": 304,
-      "checkedAt": "2026-12-04T09:15:44.940Z"
+      "jobCount": 302,
+      "checkedAt": "2026-12-04T17:59:49.538Z"
     },
     {
       "company": "Point72",
@@ -211,15 +211,15 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 258,
-      "checkedAt": "2026-12-04T09:15:43.370Z"
+      "jobCount": 256,
+      "checkedAt": "2026-12-04T17:59:49.147Z"
     },
     {
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3322,
-      "checkedAt": "2026-12-04T09:15:44.847Z"
+      "jobCount": 3364,
+      "checkedAt": "2026-12-04T17:59:51.121Z"
     },
     {
       "company": "Toyota",
