@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T00:41:36.148Z",
+  "checkedAt": "2026-12-05T08:29:41.441Z",
   "healthy": 27,
   "errors": 8,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 201,
-      "checkedAt": "2026-12-05T00:40:42.284Z"
+      "jobCount": 203,
+      "checkedAt": "2026-12-05T08:28:34.024Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,8 +44,8 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 538,
-      "checkedAt": "2026-12-05T00:40:43.488Z"
+      "jobCount": 539,
+      "checkedAt": "2026-12-05T08:28:35.120Z"
     },
     {
       "company": "Cursor",
@@ -66,8 +66,8 @@
       "company": "Datadog",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 391,
-      "checkedAt": "2026-12-05T00:40:42.880Z"
+      "jobCount": 392,
+      "checkedAt": "2026-12-05T08:28:34.479Z"
     },
     {
       "company": "Dropbox",
@@ -153,15 +153,15 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 433,
-      "checkedAt": "2026-12-05T00:40:42.990Z"
+      "jobCount": 432,
+      "checkedAt": "2026-12-05T08:28:34.599Z"
     },
     {
       "company": "Nintendo",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 63,
-      "checkedAt": "2026-12-04T09:15:43.141Z"
+      "jobCount": 64,
+      "checkedAt": "2026-12-05T08:28:33.937Z"
     },
     {
       "company": "Northrop Grumman",
@@ -190,8 +190,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 883,
-      "checkedAt": "2026-12-05T00:40:43.705Z"
+      "jobCount": 884,
+      "checkedAt": "2026-12-05T08:28:34.915Z"
     },
     {
       "company": "Palantir",
@@ -218,8 +218,8 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3359,
-      "checkedAt": "2026-12-05T00:40:44.629Z"
+      "jobCount": 3360,
+      "checkedAt": "2026-12-05T08:28:36.416Z"
     },
     {
       "company": "Toyota",
@@ -239,8 +239,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 832,
-      "checkedAt": "2026-12-05T00:40:42.404Z"
+      "jobCount": 830,
+      "checkedAt": "2026-12-05T08:28:34.082Z"
     },
     {
       "company": "Visa",

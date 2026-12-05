@@ -1,6 +1,24 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-de4464c10c9709f9de5c1bd6627cdec6c1daf052",
+      "company": "Micron Technology",
+      "title": "AI Innovation Research Engineer (Master's)",
+      "location": "San Jose, CA",
+      "url": "https://go.vansh.nyc/1E1?s=A",
+      "description": "Workday is currently unavailable. English English Arabic Chinese, Simplified Chinese, Traditional Czech Dutch Finnish Français du Canada French German Hebrew Hungarian Indonesian Italian Japanese Korean Norwegian Bokmål Polish Portuguese, Portugal Romanian Russian Spanish Swedish Thai Turkish Vietnamese Workday is currently unavailable. We are experiencing a service interruption. Your service will be restored as quickly as possible. We apologize for the inconvenience. If you are a Workday customer and require additional assistance please contact the Workday Administrator within your organization. Otherwise, please check back later. &copy; Workday, Inc. All rights reserved.",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-05T08:28:34.069Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "experienceCheckedAt": "2026-12-05T08:28:42.198Z",
+      "id": "fe7b15ba-fca3-4c98-8d9a-c393a4e0e54d",
+      "status": "review",
+      "discoveredAt": "2026-12-05T08:29:41.037Z"
+    },
+    {
       "externalId": "markdown-59072745fc9f05a431bb8ba18548e6fb795a9206",
       "company": "NVIDIA",
       "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
@@ -315,7 +333,7 @@
       "title": "Associate Embedded Software Engineer 🇺🇸",
       "location": "Roy, UT",
       "url": "https://go.vansh.nyc/1MN?s=A",
-      "description": "",
+      "description": "Workday is currently unavailable. English English Arabic Chinese, Simplified Chinese, Traditional Czech Dutch Finnish Français du Canada French German Hebrew Hungarian Indonesian Italian Japanese Korean Norwegian Bokmål Polish Portuguese, Portugal Romanian Russian Spanish Swedish Thai Turkish Vietnamese Workday is currently unavailable. We are experiencing a service interruption. Your service will be restored as quickly as possible. We apologize for the inconvenience. If you are a Workday customer and require additional assistance please contact the Workday Administrator within your organization. Otherwise, please check back later. &copy; Workday, Inc. All rights reserved.",
       "salary": "",
       "skills": [],
       "postedAt": "2026-12-01T02:45:35.146Z",
@@ -324,7 +342,8 @@
       "experienceCheck": true,
       "id": "efb974a7-e7b1-4e40-8acf-563b81fe6fbc",
       "status": "review",
-      "discoveredAt": "2026-12-01T02:46:35.727Z"
+      "discoveredAt": "2026-12-01T02:46:35.727Z",
+      "experienceCheckedAt": "2026-12-05T08:28:38.001Z"
     },
     {
       "externalId": "markdown-1311527c8f4bf9e427b7338b02f42d96ec856ac8",
@@ -332,7 +351,7 @@
       "title": "New Grad 2027: Software Engineer 🇺🇸",
       "location": "Dulles, VA",
       "url": "https://go.vansh.nyc/1Ng?s=A",
-      "description": "",
+      "description": "Workday is currently unavailable. English English Arabic Chinese, Simplified Chinese, Traditional Czech Dutch Finnish Français du Canada French German Hebrew Hungarian Indonesian Italian Japanese Korean Norwegian Bokmål Polish Portuguese, Portugal Romanian Russian Spanish Swedish Thai Turkish Vietnamese Workday is currently unavailable. We are experiencing a service interruption. Your service will be restored as quickly as possible. We apologize for the inconvenience. If you are a Workday customer and require additional assistance please contact the Workday Administrator within your organization. Otherwise, please check back later. &copy; Workday, Inc. All rights reserved.",
       "salary": "",
       "skills": [],
       "postedAt": "2026-12-01T02:45:35.146Z",
@@ -341,7 +360,8 @@
       "experienceCheck": true,
       "id": "2e9e089f-b225-4dfb-9c0f-c7f7f828d4af",
       "status": "review",
-      "discoveredAt": "2026-12-01T02:46:35.727Z"
+      "discoveredAt": "2026-12-01T02:46:35.727Z",
+      "experienceCheckedAt": "2026-12-05T08:28:37.451Z"
     },
     {
       "externalId": "markdown-fcedc78ebc4c82e9f037bbd7a50cf3695505ebd8",
@@ -10587,7 +10607,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-04T18:01:02.313Z",
+  "lastScanAt": "2026-12-05T08:29:41.103Z",
   "lastDigestAt": "2026-11-14T23:31:53.926Z",
   "delivery": {
     "smsConfigured": true,
