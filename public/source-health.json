@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-05T08:29:41.441Z",
-  "healthy": 27,
-  "errors": 8,
+  "checkedAt": "2026-12-05T17:23:56.044Z",
+  "healthy": 26,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 203,
-      "checkedAt": "2026-12-05T08:28:34.024Z"
+      "jobCount": 198,
+      "checkedAt": "2026-12-05T17:23:02.083Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -218,15 +218,16 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3360,
-      "checkedAt": "2026-12-05T08:28:36.416Z"
+      "jobCount": 3362,
+      "checkedAt": "2026-12-05T17:23:03.753Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-03T17:35:14.649Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-05T17:23:55.981Z"
     },
     {
       "company": "Uber",
@@ -239,8 +240,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 830,
-      "checkedAt": "2026-12-05T08:28:34.082Z"
+      "jobCount": 827,
+      "checkedAt": "2026-12-05T17:23:02.101Z"
     },
     {
       "company": "Visa",
