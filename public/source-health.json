@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T04:06:23.381Z",
+  "checkedAt": "2026-12-06T13:16:34.917Z",
   "healthy": 26,
   "errors": 9,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 196,
-      "checkedAt": "2026-12-06T04:05:31.936Z"
+      "jobCount": 194,
+      "checkedAt": "2026-12-06T13:15:20.822Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -138,9 +138,9 @@
       "company": "MetLife",
       "type": "lever",
       "status": "error",
-      "message": "MetLife: 404",
+      "message": "The operation was aborted due to timeout",
       "jobCount": 0,
-      "checkedAt": "2026-11-17T19:19:49.908Z"
+      "checkedAt": "2026-12-06T13:16:34.488Z"
     },
     {
       "company": "Microchip",
@@ -240,8 +240,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 830,
-      "checkedAt": "2026-12-06T04:05:32.065Z"
+      "jobCount": 831,
+      "checkedAt": "2026-12-06T13:15:20.876Z"
     },
     {
       "company": "Visa",
