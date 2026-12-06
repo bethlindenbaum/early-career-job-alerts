@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T23:21:17.035Z",
+  "checkedAt": "2026-12-06T04:06:23.381Z",
   "healthy": 26,
   "errors": 9,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 199,
-      "checkedAt": "2026-12-05T23:20:26.055Z"
+      "jobCount": 196,
+      "checkedAt": "2026-12-06T04:05:31.936Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -59,8 +59,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 847,
-      "checkedAt": "2026-12-05T00:40:43.284Z"
+      "jobCount": 846,
+      "checkedAt": "2026-12-06T04:05:32.913Z"
     },
     {
       "company": "Datadog",
@@ -240,8 +240,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 829,
-      "checkedAt": "2026-12-05T23:20:26.204Z"
+      "jobCount": 830,
+      "checkedAt": "2026-12-06T04:05:32.065Z"
     },
     {
       "company": "Visa",
