@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-custom:microsoft:e786f1049c966782798d",
+      "company": "Microsoft",
+      "title": "Software Engineer - Red Team",
+      "location": "Redmond, WA",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-04",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "3de33aba-c641-47f9-a656-9b8267d02244",
+      "status": "review",
+      "discoveredAt": "2026-12-09T22:29:07.864Z"
+    },
+    {
+      "externalId": "applyguy-custom:amazon:8c89c86380832db7e0ec",
+      "company": "Amazon",
+      "title": "Software Engineer I, Ads",
+      "location": "San Francisco, CA",
+      "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-09",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "07751588-f30d-4148-bfab-7b75928a4cb4",
+      "status": "review",
+      "discoveredAt": "2026-12-09T22:29:07.864Z"
+    },
+    {
       "externalId": "gh-SpaceX-8930370002",
       "company": "SpaceX",
       "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink/Starmind)",
@@ -10624,7 +10656,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-08T01:26:00.546Z",
+  "lastScanAt": "2026-12-09T22:29:07.909Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
