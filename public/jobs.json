@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-762ccf96f6378fe497baebc269296a5a7ebc3b8d",
+      "company": "Amazon",
+      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+      "location": "Cupertino, CA",
+      "url": "https://go.vansh.nyc/1SG?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-11T03:47:01.047Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "05deee46-6397-45ff-8a52-458975c4923b",
+      "status": "review",
+      "discoveredAt": "2026-12-11T03:47:57.142Z"
+    },
+    {
       "externalId": "applyguy-custom:microsoft:e786f1049c966782798d",
       "company": "Microsoft",
       "title": "Software Engineer - Red Team",
@@ -10656,7 +10673,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-09T22:29:07.909Z",
+  "lastScanAt": "2026-12-11T03:47:57.207Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
