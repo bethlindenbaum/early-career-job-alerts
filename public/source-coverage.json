@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-09-28T20:07:16.030Z",
+  "generatedAt": "2026-12-15T11:25:45.184Z",
   "targetCompanies": 109,
-  "directCompanies": 31,
+  "directCompanies": 32,
   "fallbackEnabled": true,
   "fallbackName": "ApplyGuy 2027 New Grad Jobs, Vansh New Grad 2027, Zapply Hardware & Systems Engineering",
   "fallbackSources": [
@@ -150,8 +150,8 @@
     },
     {
       "company": "Comcast",
-      "direct": false,
-      "provider": null,
+      "direct": true,
+      "provider": "workday",
       "fallback": true
     },
     {

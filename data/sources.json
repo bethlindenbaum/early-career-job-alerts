@@ -31,6 +31,14 @@
     "token": "cloudflare"
   },
   {
+    "company": "Comcast",
+    "type": "workday",
+    "host": "comcast.wd115.myworkdayjobs.com",
+    "tenant": "comcast",
+    "site": "Comcast_Careers",
+    "discovery": "fallback-listing"
+  },
+  {
     "company": "Cursor",
     "type": "ashby",
     "token": "cursor"
