@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-5d111d7d978e427827b51d05f5530eed50095b41",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Robotics",
+      "location": "4 locations Austin, TX Bellevue, WA North Reading, MA Westborough, MA",
+      "url": "https://go.vansh.nyc/19D?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-17T06:52:20.185Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "e31685db-e29c-4ed9-90f8-1e8b599a4c10",
+      "status": "review",
+      "discoveredAt": "2026-12-17T06:53:18.958Z"
+    },
+    {
       "externalId": "markdown-5bde80446ec3506335622addeeffb899ab9f72c0",
       "company": "Roblox",
       "title": "New Grad 2027: Security Software Engineer",
@@ -11014,7 +11031,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-16T19:29:34.101Z",
+  "lastScanAt": "2026-12-17T06:53:18.993Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
