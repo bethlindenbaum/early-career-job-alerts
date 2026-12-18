@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-18T01:44:50.564Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-18T07:16:46.654Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 171,
-      "checkedAt": "2026-12-18T01:42:42.837Z"
+      "jobCount": 198,
+      "checkedAt": "2026-12-18T07:14:32.406Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,16 +44,15 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 555,
-      "checkedAt": "2026-12-18T01:42:44.774Z"
+      "jobCount": 558,
+      "checkedAt": "2026-12-18T07:14:33.592Z"
     },
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-17T22:33:14.160Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-18T07:14:32.731Z"
     },
     {
       "company": "Cursor",
@@ -67,22 +66,22 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 762,
-      "checkedAt": "2026-12-18T01:42:43.663Z"
+      "jobCount": 754,
+      "checkedAt": "2026-12-18T07:14:33.352Z"
     },
     {
       "company": "Datadog",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 404,
-      "checkedAt": "2026-12-17T18:43:35.384Z"
+      "jobCount": 403,
+      "checkedAt": "2026-12-18T07:14:32.912Z"
     },
     {
       "company": "Dropbox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 81,
-      "checkedAt": "2026-12-17T22:31:04.507Z"
+      "jobCount": 85,
+      "checkedAt": "2026-12-18T07:14:32.498Z"
     },
     {
       "company": "Epic Games",
@@ -102,15 +101,15 @@
       "company": "IMC Trading",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 136,
-      "checkedAt": "2026-12-17T18:43:34.910Z"
+      "jobCount": 135,
+      "checkedAt": "2026-12-18T07:14:32.400Z"
     },
     {
       "company": "Jane Street",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 215,
-      "checkedAt": "2026-12-17T22:31:04.466Z"
+      "jobCount": 214,
+      "checkedAt": "2026-12-18T07:14:32.434Z"
     },
     {
       "company": "LinkedIn",
@@ -161,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 450,
-      "checkedAt": "2026-12-18T01:42:43.285Z"
+      "jobCount": 449,
+      "checkedAt": "2026-12-18T07:14:33.064Z"
     },
     {
       "company": "Nintendo",
@@ -198,8 +197,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 889,
-      "checkedAt": "2026-12-18T01:42:43.534Z"
+      "jobCount": 890,
+      "checkedAt": "2026-12-18T07:14:33.822Z"
     },
     {
       "company": "Palantir",
@@ -219,23 +218,22 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 251,
-      "checkedAt": "2026-12-18T01:42:43.087Z"
+      "jobCount": 253,
+      "checkedAt": "2026-12-18T07:14:32.725Z"
     },
     {
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3575,
-      "checkedAt": "2026-12-18T01:42:44.542Z"
+      "jobCount": 3578,
+      "checkedAt": "2026-12-18T07:14:34.980Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-17T18:45:51.977Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-18T07:14:33.068Z"
     },
     {
       "company": "Uber",
@@ -248,8 +246,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 867,
-      "checkedAt": "2026-12-18T01:42:42.899Z"
+      "jobCount": 866,
+      "checkedAt": "2026-12-18T07:14:32.589Z"
     },
     {
       "company": "Visa",

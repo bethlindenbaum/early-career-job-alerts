@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-b1e45755-b6f9-4544-8682-ca88ad68b974",
+      "company": "Northrop Grumman",
+      "title": "Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)",
+      "location": "Manhattan Beach, CA",
+      "url": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-16",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "0b0f9e96-9ce5-48c5-bd4d-cbe4cb2a9bb2",
+      "status": "review",
+      "discoveredAt": "2026-12-18T07:16:46.140Z"
+    },
+    {
+      "externalId": "applyguy-3f03be74-0c19-4421-9762-73190c141a5e",
+      "company": "Medtronic",
+      "title": "Software Development Engineer I in Test (SDET)- Onsite",
+      "location": "Fridley, MN",
+      "url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-16",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "57a0dc76-6a03-464f-932a-ed2f9bb75156",
+      "status": "review",
+      "discoveredAt": "2026-12-18T07:16:46.140Z"
+    },
+    {
       "externalId": "lever-Palantir-95e0d2b0-437a-4096-a5c6-0f247f426c90",
       "company": "Palantir",
       "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
@@ -11097,7 +11129,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-18T01:44:49.836Z",
+  "lastScanAt": "2026-12-18T07:16:46.209Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
