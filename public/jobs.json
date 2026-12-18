@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-custom:amazon:66861f223b4a4feb220c",
+      "company": "Amazon",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "url": "https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-18",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "d81a115d-8f77-4c37-8340-41863effbd12",
+      "status": "review",
+      "discoveredAt": "2026-12-18T22:19:06.323Z"
+    },
+    {
       "externalId": "markdown-a029e3139505e5ff65d526a8e412fcbba9ffbed3",
       "company": "NVIDIA",
       "title": "Developer Technology Engineer, AI (Master's)",
@@ -11147,7 +11163,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-18T13:55:37.366Z",
+  "lastScanAt": "2026-12-18T22:19:06.388Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
