@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T22:33:14.806Z",
+  "checkedAt": "2026-12-18T01:44:50.564Z",
   "healthy": 26,
   "errors": 10,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 177,
-      "checkedAt": "2026-12-17T22:31:04.301Z"
+      "jobCount": 171,
+      "checkedAt": "2026-12-18T01:42:42.837Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,8 +44,8 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 554,
-      "checkedAt": "2026-12-17T22:31:05.327Z"
+      "jobCount": 555,
+      "checkedAt": "2026-12-18T01:42:44.774Z"
     },
     {
       "company": "Comcast",
@@ -67,8 +67,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 765,
-      "checkedAt": "2026-12-17T22:31:05.144Z"
+      "jobCount": 762,
+      "checkedAt": "2026-12-18T01:42:43.663Z"
     },
     {
       "company": "Datadog",
@@ -131,8 +131,8 @@
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 147,
-      "checkedAt": "2026-12-17T22:31:04.538Z"
+      "jobCount": 148,
+      "checkedAt": "2026-12-18T01:42:43.012Z"
     },
     {
       "company": "Medtronic",
@@ -161,15 +161,15 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 449,
-      "checkedAt": "2026-12-17T22:31:04.990Z"
+      "jobCount": 450,
+      "checkedAt": "2026-12-18T01:42:43.285Z"
     },
     {
       "company": "Nintendo",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 58,
-      "checkedAt": "2026-12-17T18:43:35.060Z"
+      "jobCount": 59,
+      "checkedAt": "2026-12-18T01:42:42.871Z"
     },
     {
       "company": "Northrop Grumman",
@@ -183,8 +183,8 @@
       "company": "Notion",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 171,
-      "checkedAt": "2026-12-17T06:52:20.095Z"
+      "jobCount": 172,
+      "checkedAt": "2026-12-18T01:42:42.821Z"
     },
     {
       "company": "NVIDIA",
@@ -198,8 +198,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 884,
-      "checkedAt": "2026-12-17T22:31:05.514Z"
+      "jobCount": 889,
+      "checkedAt": "2026-12-18T01:42:43.534Z"
     },
     {
       "company": "Palantir",
@@ -219,15 +219,15 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 249,
-      "checkedAt": "2026-12-17T22:31:04.643Z"
+      "jobCount": 251,
+      "checkedAt": "2026-12-18T01:42:43.087Z"
     },
     {
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3566,
-      "checkedAt": "2026-12-17T22:31:06.376Z"
+      "jobCount": 3575,
+      "checkedAt": "2026-12-18T01:42:44.542Z"
     },
     {
       "company": "Toyota",
@@ -248,8 +248,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 869,
-      "checkedAt": "2026-12-17T22:31:04.450Z"
+      "jobCount": 867,
+      "checkedAt": "2026-12-18T01:42:42.899Z"
     },
     {
       "company": "Visa",
