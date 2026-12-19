@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T12:44:03.503Z",
-  "healthy": 28,
-  "errors": 8,
+  "checkedAt": "2026-12-19T17:19:46.681Z",
+  "healthy": 26,
+  "errors": 10,
   "sources": [
     {
       "company": "Adobe",
@@ -50,9 +50,10 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-19T06:33:25.883Z"
+      "status": "error",
+      "message": "Comcast: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-19T17:19:46.589Z"
     },
     {
       "company": "Cursor",
@@ -197,8 +198,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 908,
-      "checkedAt": "2026-12-19T06:33:26.498Z"
+      "jobCount": 907,
+      "checkedAt": "2026-12-19T17:17:46.807Z"
     },
     {
       "company": "Palantir",
@@ -218,8 +219,8 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 258,
-      "checkedAt": "2026-12-19T06:33:25.880Z"
+      "jobCount": 256,
+      "checkedAt": "2026-12-19T17:17:45.837Z"
     },
     {
       "company": "SpaceX",
@@ -231,9 +232,10 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-19T06:33:26.500Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-19T17:19:46.589Z"
     },
     {
       "company": "Uber",
