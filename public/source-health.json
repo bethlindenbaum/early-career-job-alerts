@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T01:23:03.531Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-19T06:35:38.265Z",
+  "healthy": 29,
+  "errors": 7,
   "sources": [
     {
       "company": "Adobe",
@@ -44,16 +44,15 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 563,
-      "checkedAt": "2026-12-19T01:20:51.792Z"
+      "jobCount": 561,
+      "checkedAt": "2026-12-19T06:33:26.307Z"
     },
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-19T01:23:03.203Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-19T06:33:25.883Z"
     },
     {
       "company": "Cursor",
@@ -67,8 +66,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 746,
-      "checkedAt": "2026-12-19T01:20:51.606Z"
+      "jobCount": 745,
+      "checkedAt": "2026-12-19T06:33:26.167Z"
     },
     {
       "company": "Datadog",
@@ -95,8 +94,8 @@
       "company": "Hudl",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 48,
-      "checkedAt": "2026-12-18T22:17:04.437Z"
+      "jobCount": 47,
+      "checkedAt": "2026-12-19T06:33:25.576Z"
     },
     {
       "company": "IMC Trading",
@@ -189,17 +188,16 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "error",
-      "message": "NVIDIA: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-19T01:23:03.203Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-19T06:33:26.724Z"
     },
     {
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 909,
-      "checkedAt": "2026-12-19T01:20:51.984Z"
+      "jobCount": 908,
+      "checkedAt": "2026-12-19T06:33:26.498Z"
     },
     {
       "company": "Palantir",
@@ -219,8 +217,8 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 260,
-      "checkedAt": "2026-12-19T01:20:51.181Z"
+      "jobCount": 258,
+      "checkedAt": "2026-12-19T06:33:25.880Z"
     },
     {
       "company": "SpaceX",
@@ -232,10 +230,9 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-18T18:31:13.192Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-19T06:33:26.500Z"
     },
     {
       "company": "Uber",
