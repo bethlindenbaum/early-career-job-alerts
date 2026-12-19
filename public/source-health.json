@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T20:19:56.447Z",
-  "healthy": 28,
-  "errors": 8,
+  "checkedAt": "2026-12-19T23:08:53.079Z",
+  "healthy": 27,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
@@ -231,9 +231,10 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-19T20:17:52.910Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-19T23:08:52.593Z"
     },
     {
       "company": "Uber",
@@ -246,8 +247,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 876,
-      "checkedAt": "2026-12-19T20:17:52.145Z"
+      "jobCount": 875,
+      "checkedAt": "2026-12-19T23:06:49.443Z"
     },
     {
       "company": "Visa",
