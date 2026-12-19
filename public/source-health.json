@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-19T06:35:38.265Z",
-  "healthy": 29,
-  "errors": 7,
+  "checkedAt": "2026-12-19T12:44:03.503Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 202,
-      "checkedAt": "2026-12-19T01:20:51.038Z"
+      "jobCount": 195,
+      "checkedAt": "2026-12-19T12:41:54.687Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -188,9 +188,10 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-19T06:33:26.724Z"
+      "status": "error",
+      "message": "NVIDIA: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-19T12:44:03.428Z"
     },
     {
       "company": "OpenAI",
