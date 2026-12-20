@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T01:51:39.162Z",
+  "checkedAt": "2026-12-20T07:10:41.872Z",
   "healthy": 26,
   "errors": 10,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 195,
-      "checkedAt": "2026-12-19T12:41:54.687Z"
+      "jobCount": 199,
+      "checkedAt": "2026-12-20T07:08:30.191Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,8 +44,8 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 561,
-      "checkedAt": "2026-12-19T06:33:26.307Z"
+      "jobCount": 560,
+      "checkedAt": "2026-12-20T07:08:31.329Z"
     },
     {
       "company": "Comcast",
@@ -248,8 +248,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 875,
-      "checkedAt": "2026-12-19T23:06:49.443Z"
+      "jobCount": 876,
+      "checkedAt": "2026-12-20T07:08:30.214Z"
     },
     {
       "company": "Visa",
