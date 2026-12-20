@@ -1,22 +1,21 @@
 {
-  "checkedAt": "2026-12-20T20:48:24.518Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-20T23:56:23.088Z",
+  "healthy": 31,
+  "errors": 5,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "error",
-      "message": "Adobe: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-13T02:11:52.368Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-20T23:54:34.065Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 197,
-      "checkedAt": "2026-12-20T20:46:50.969Z"
+      "jobCount": 193,
+      "checkedAt": "2026-12-20T23:54:33.255Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -35,10 +34,9 @@
     {
       "company": "Cisco",
       "type": "workday",
-      "status": "error",
-      "message": "Cisco: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-13T02:11:52.368Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-20T23:54:33.518Z"
     },
     {
       "company": "Cloudflare",
@@ -137,10 +135,9 @@
     {
       "company": "Medtronic",
       "type": "workday",
-      "status": "error",
-      "message": "Medtronic: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-13T02:11:52.368Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-20T23:54:34.850Z"
     },
     {
       "company": "MetLife",
@@ -189,10 +186,9 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "error",
-      "message": "NVIDIA: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-19T12:44:03.428Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-20T23:54:34.849Z"
     },
     {
       "company": "OpenAI",
@@ -232,10 +228,9 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-19T23:08:52.593Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-20T23:54:34.065Z"
     },
     {
       "company": "Uber",
