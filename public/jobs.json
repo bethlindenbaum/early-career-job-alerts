@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-b95e7c5dd8086797234a3bfff06c952986110bf4",
+      "company": "Amazon",
+      "title": "New Grad 2027: Software Development Engineer, Robotics",
+      "location": "7 locations Seattle, WA Nashville, TN Austin, TX North Reading, MA Arlington, VA Bellevue, WA Westborough, MA",
+      "url": "https://go.vansh.nyc/HB?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-21T02:52:22.257Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "4035da5c-f7e7-4f16-9391-260923d6c5ab",
+      "status": "review",
+      "discoveredAt": "2026-12-21T02:54:05.903Z"
+    },
+    {
       "externalId": "markdown-b69093a762a1f11f75e0e9fe35a0143e6929a1dc",
       "company": "Micron Technology",
       "title": "AI Engineer",
@@ -11181,7 +11198,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-19T01:23:03.203Z",
+  "lastScanAt": "2026-12-21T02:54:05.927Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
