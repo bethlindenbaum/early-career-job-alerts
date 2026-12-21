@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-21T09:52:29.444Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-21T19:36:49.403Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -44,16 +44,15 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 562,
-      "checkedAt": "2026-12-21T09:50:32.532Z"
+      "jobCount": 558,
+      "checkedAt": "2026-12-21T19:35:03.395Z"
     },
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-20T17:48:11.617Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-21T19:35:02.502Z"
     },
     {
       "company": "Cursor",
@@ -67,15 +66,15 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 742,
-      "checkedAt": "2026-12-21T09:50:32.306Z"
+      "jobCount": 733,
+      "checkedAt": "2026-12-21T19:35:03.179Z"
     },
     {
       "company": "Datadog",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 395,
-      "checkedAt": "2026-12-21T09:50:31.898Z"
+      "jobCount": 393,
+      "checkedAt": "2026-12-21T19:35:02.787Z"
     },
     {
       "company": "Dropbox",
@@ -95,22 +94,22 @@
       "company": "Hudl",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 47,
-      "checkedAt": "2026-12-19T06:33:25.576Z"
+      "jobCount": 51,
+      "checkedAt": "2026-12-21T19:35:02.131Z"
     },
     {
       "company": "IMC Trading",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 136,
-      "checkedAt": "2026-12-21T09:50:31.251Z"
+      "jobCount": 141,
+      "checkedAt": "2026-12-21T19:35:02.239Z"
     },
     {
       "company": "Jane Street",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 215,
-      "checkedAt": "2026-12-21T09:50:31.550Z"
+      "jobCount": 214,
+      "checkedAt": "2026-12-21T19:35:02.343Z"
     },
     {
       "company": "LinkedIn",
@@ -124,15 +123,15 @@
       "company": "Lucid Software",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 17,
-      "checkedAt": "2026-12-19T01:20:50.746Z"
+      "jobCount": 16,
+      "checkedAt": "2026-12-21T19:35:02.179Z"
     },
     {
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 141,
-      "checkedAt": "2026-12-19T01:20:51.029Z"
+      "jobCount": 140,
+      "checkedAt": "2026-12-21T19:35:02.494Z"
     },
     {
       "company": "Medtronic",
@@ -161,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 453,
-      "checkedAt": "2026-12-21T09:50:32.041Z"
+      "jobCount": 454,
+      "checkedAt": "2026-12-21T19:35:02.922Z"
     },
     {
       "company": "Nintendo",
@@ -183,8 +182,8 @@
       "company": "Notion",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 172,
-      "checkedAt": "2026-12-20T01:49:35.383Z"
+      "jobCount": 174,
+      "checkedAt": "2026-12-21T19:35:02.677Z"
     },
     {
       "company": "NVIDIA",
@@ -198,8 +197,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 907,
-      "checkedAt": "2026-12-21T09:50:32.767Z"
+      "jobCount": 897,
+      "checkedAt": "2026-12-21T19:35:03.626Z"
     },
     {
       "company": "Palantir",
@@ -212,8 +211,8 @@
       "company": "Point72",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 200,
-      "checkedAt": "2026-12-18T18:29:03.025Z"
+      "jobCount": 199,
+      "checkedAt": "2026-12-21T19:35:02.532Z"
     },
     {
       "company": "Roblox",
@@ -226,8 +225,8 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3583,
-      "checkedAt": "2026-12-21T09:50:33.803Z"
+      "jobCount": 3596,
+      "checkedAt": "2026-12-21T19:35:04.625Z"
     },
     {
       "company": "Toyota",
