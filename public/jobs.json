@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-71eb468f-9388-4742-ba72-bc80d590ae8d",
+      "company": "NVIDIA",
+      "title": "System Software Engineer - New College Grad 2027",
+      "location": "Santa Clara, CA",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
+      "description": "New Grad explicit",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-21",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "7b06334c-90ad-41e8-9a10-9b0f370f322c",
+      "status": "review",
+      "discoveredAt": "2026-12-22T08:01:44.691Z"
+    },
+    {
       "externalId": "markdown-b69093a762a1f11f75e0e9fe35a0143e6929a1dc",
       "company": "Micron Technology",
       "title": "AI Engineer",
@@ -11181,7 +11197,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-21T09:52:29.349Z",
+  "lastScanAt": "2026-12-22T08:01:44.752Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
