@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-24T20:00:39.923Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-24T23:55:35.169Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 196,
-      "checkedAt": "2026-12-24T14:12:34.232Z"
+      "jobCount": 199,
+      "checkedAt": "2026-12-24T23:54:02.810Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,10 +50,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-24T20:00:39.802Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-24T23:54:03.066Z"
     },
     {
       "company": "Cursor",
@@ -67,8 +66,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 720,
-      "checkedAt": "2026-12-24T19:59:07.450Z"
+      "jobCount": 719,
+      "checkedAt": "2026-12-24T23:54:00.911Z"
     },
     {
       "company": "Datadog",
@@ -198,8 +197,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 877,
-      "checkedAt": "2026-12-24T19:59:07.881Z"
+      "jobCount": 878,
+      "checkedAt": "2026-12-24T23:54:01.221Z"
     },
     {
       "company": "Palantir",
@@ -219,8 +218,8 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 256,
-      "checkedAt": "2026-12-23T14:46:24.261Z"
+      "jobCount": 255,
+      "checkedAt": "2026-12-24T23:54:00.667Z"
     },
     {
       "company": "SpaceX",
