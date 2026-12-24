@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-b4a1b5566c1e9800ab4599d394e09338cdede135",
+      "company": "Intel",
+      "title": "GPU Software Development Engineer",
+      "location": "Folsom, CA",
+      "url": "https://go.vansh.nyc/28F?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-24T00:22:18.391Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "6389dd1a-226c-4cd9-96ff-4647a2a0fc7c",
+      "status": "review",
+      "discoveredAt": "2026-12-24T00:23:56.548Z"
+    },
+    {
       "externalId": "markdown-250e585fb3d19a64ab323828d87f09081ad76619",
       "company": "NVIDIA",
       "title": "New Grad 2027: Software Engineer, Full Stack",
@@ -11250,7 +11267,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-23T01:06:26.048Z",
+  "lastScanAt": "2026-12-24T00:23:56.609Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
