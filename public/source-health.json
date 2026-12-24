@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-24T06:29:46.951Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-24T14:14:23.372Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 197,
-      "checkedAt": "2026-12-24T06:28:12.278Z"
+      "jobCount": 196,
+      "checkedAt": "2026-12-24T14:12:34.232Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,10 +50,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-24T06:29:46.886Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-24T14:12:34.367Z"
     },
     {
       "company": "Cursor",
@@ -67,15 +66,15 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 723,
-      "checkedAt": "2026-12-24T06:28:12.957Z"
+      "jobCount": 721,
+      "checkedAt": "2026-12-24T14:12:37.817Z"
     },
     {
       "company": "Datadog",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 379,
-      "checkedAt": "2026-12-24T00:22:18.706Z"
+      "jobCount": 378,
+      "checkedAt": "2026-12-24T14:12:34.639Z"
     },
     {
       "company": "Dropbox",
@@ -102,8 +101,8 @@
       "company": "IMC Trading",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 140,
-      "checkedAt": "2026-12-24T06:28:12.333Z"
+      "jobCount": 141,
+      "checkedAt": "2026-12-24T14:12:34.179Z"
     },
     {
       "company": "Jane Street",
@@ -161,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 445,
-      "checkedAt": "2026-12-24T00:22:18.854Z"
+      "jobCount": 444,
+      "checkedAt": "2026-12-24T14:12:34.752Z"
     },
     {
       "company": "Nintendo",
@@ -212,8 +211,8 @@
       "company": "Point72",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 196,
-      "checkedAt": "2026-12-24T06:28:12.411Z"
+      "jobCount": 197,
+      "checkedAt": "2026-12-24T14:12:34.289Z"
     },
     {
       "company": "Roblox",
