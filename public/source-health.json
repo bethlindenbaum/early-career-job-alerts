@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-25T17:39:34.965Z",
-  "healthy": 30,
-  "errors": 6,
+  "checkedAt": "2026-12-25T22:11:33.481Z",
+  "healthy": 33,
+  "errors": 3,
   "sources": [
     {
       "company": "Adobe",
@@ -14,8 +14,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 186,
-      "checkedAt": "2026-12-25T17:37:59.387Z"
+      "jobCount": 189,
+      "checkedAt": "2026-12-25T22:09:45.963Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -48,10 +48,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-25T03:39:35.687Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T22:09:46.209Z"
     },
     {
       "company": "Cursor",
@@ -135,10 +134,9 @@
     {
       "company": "Medtronic",
       "type": "workday",
-      "status": "error",
-      "message": "Medtronic: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-23T07:06:34.460Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T22:09:47.265Z"
     },
     {
       "company": "MetLife",
@@ -172,10 +170,9 @@
     {
       "company": "Northrop Grumman",
       "type": "workday",
-      "status": "error",
-      "message": "Northrop Grumman: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-23T07:06:34.460Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T22:09:46.242Z"
     },
     {
       "company": "Notion",
@@ -216,8 +213,8 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 255,
-      "checkedAt": "2026-12-24T23:54:00.667Z"
+      "jobCount": 254,
+      "checkedAt": "2026-12-25T22:09:46.240Z"
     },
     {
       "company": "SpaceX",
@@ -244,8 +241,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 882,
-      "checkedAt": "2026-12-25T03:37:55.729Z"
+      "jobCount": 884,
+      "checkedAt": "2026-12-25T22:09:46.252Z"
     },
     {
       "company": "Visa",
