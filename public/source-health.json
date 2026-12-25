@@ -1,22 +1,22 @@
 {
-  "checkedAt": "2026-12-25T03:39:35.764Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-25T11:03:16.879Z",
+  "healthy": 29,
+  "errors": 7,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "error",
-      "message": "Adobe: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-24T06:29:46.886Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T11:01:37.008Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
-      "status": "healthy",
-      "jobCount": 193,
-      "checkedAt": "2026-12-25T03:37:55.845Z"
+      "status": "error",
+      "message": "ApplyGuy 2027 New Grad Jobs: 503",
+      "jobCount": 0,
+      "checkedAt": "2026-12-25T11:03:16.569Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -35,17 +35,16 @@
     {
       "company": "Cisco",
       "type": "workday",
-      "status": "error",
-      "message": "Cisco: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-24T06:29:46.886Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T11:01:36.761Z"
     },
     {
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 543,
-      "checkedAt": "2026-12-24T19:59:07.664Z"
+      "jobCount": 542,
+      "checkedAt": "2026-12-25T11:01:37.386Z"
     },
     {
       "company": "Comcast",
@@ -189,10 +188,9 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "error",
-      "message": "NVIDIA: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-24T06:29:46.886Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-25T11:01:37.573Z"
     },
     {
       "company": "OpenAI",
