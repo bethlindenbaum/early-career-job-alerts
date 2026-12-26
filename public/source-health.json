@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T02:18:03.539Z",
+  "checkedAt": "2026-12-26T08:43:08.370Z",
   "healthy": 27,
   "errors": 9,
   "sources": [
@@ -7,16 +7,16 @@
       "company": "Adobe",
       "type": "workday",
       "status": "error",
-      "message": "Adobe: 429",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "checkedAt": "2026-12-26T08:43:07.788Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 182,
-      "checkedAt": "2026-12-26T02:16:32.010Z"
+      "jobCount": 186,
+      "checkedAt": "2026-12-26T08:41:23.992Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -36,9 +36,9 @@
       "company": "Cisco",
       "type": "workday",
       "status": "error",
-      "message": "Cisco: 429",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "checkedAt": "2026-12-26T08:43:07.788Z"
     },
     {
       "company": "Cloudflare",
@@ -137,9 +137,9 @@
       "company": "Medtronic",
       "type": "workday",
       "status": "error",
-      "message": "Medtronic: 429",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "checkedAt": "2026-12-26T08:43:07.788Z"
     },
     {
       "company": "MetLife",
@@ -174,9 +174,9 @@
       "company": "Northrop Grumman",
       "type": "workday",
       "status": "error",
-      "message": "Northrop Grumman: 429",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "checkedAt": "2026-12-26T08:43:07.788Z"
     },
     {
       "company": "Notion",
@@ -189,9 +189,9 @@
       "company": "NVIDIA",
       "type": "workday",
       "status": "error",
-      "message": "NVIDIA: 429",
+      "message": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "checkedAt": "2026-12-26T08:43:07.788Z"
     },
     {
       "company": "OpenAI",
