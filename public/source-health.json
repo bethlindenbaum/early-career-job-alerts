@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-26T15:19:07.795Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-26T19:27:55.646Z",
+  "healthy": 27,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 182,
-      "checkedAt": "2026-12-26T15:17:31.562Z"
+      "jobCount": 181,
+      "checkedAt": "2026-12-26T19:26:20.919Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,10 +50,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T15:19:07.692Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-26T19:26:21.123Z"
     },
     {
       "company": "Cursor",
@@ -248,8 +247,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 888,
-      "checkedAt": "2026-12-26T15:17:31.697Z"
+      "jobCount": 889,
+      "checkedAt": "2026-12-26T19:26:20.963Z"
     },
     {
       "company": "Visa",
