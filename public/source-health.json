@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-26T19:27:55.646Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-26T22:56:22.447Z",
+  "healthy": 26,
+  "errors": 10,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 181,
-      "checkedAt": "2026-12-26T19:26:20.919Z"
+      "jobCount": 183,
+      "checkedAt": "2026-12-26T22:54:35.723Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,9 +50,10 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-26T19:26:21.123Z"
+      "status": "error",
+      "message": "Comcast: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-26T22:56:22.327Z"
     },
     {
       "company": "Cursor",
