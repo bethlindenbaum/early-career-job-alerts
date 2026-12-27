@@ -1,22 +1,21 @@
 {
-  "checkedAt": "2026-12-26T22:56:22.447Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-27T02:04:43.366Z",
+  "healthy": 32,
+  "errors": 4,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "error",
-      "message": "Adobe: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T15:19:07.692Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:00.763Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 183,
-      "checkedAt": "2026-12-26T22:54:35.723Z"
+      "jobCount": 178,
+      "checkedAt": "2026-12-27T02:03:00.225Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -35,25 +34,23 @@
     {
       "company": "Cisco",
       "type": "workday",
-      "status": "error",
-      "message": "Cisco: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T15:19:07.692Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:00.459Z"
     },
     {
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 542,
-      "checkedAt": "2026-12-25T11:01:37.386Z"
+      "jobCount": 541,
+      "checkedAt": "2026-12-27T02:03:00.756Z"
     },
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T22:56:22.327Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:00.459Z"
     },
     {
       "company": "Cursor",
@@ -137,10 +134,9 @@
     {
       "company": "Medtronic",
       "type": "workday",
-      "status": "error",
-      "message": "Medtronic: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T15:19:07.692Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:02.433Z"
     },
     {
       "company": "MetLife",
@@ -189,10 +185,9 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "error",
-      "message": "NVIDIA: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T15:19:07.692Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:01.316Z"
     },
     {
       "company": "OpenAI",
@@ -226,16 +221,15 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3636,
-      "checkedAt": "2026-12-25T03:37:57.312Z"
+      "jobCount": 3635,
+      "checkedAt": "2026-12-27T02:03:02.429Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-26T02:18:03.466Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T02:03:00.865Z"
     },
     {
       "company": "Uber",
@@ -248,8 +242,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 889,
-      "checkedAt": "2026-12-26T19:26:20.963Z"
+      "jobCount": 891,
+      "checkedAt": "2026-12-27T02:03:00.280Z"
     },
     {
       "company": "Visa",
