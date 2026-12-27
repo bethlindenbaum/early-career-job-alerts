@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-27T20:00:40.248Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-27T23:30:08.220Z",
+  "healthy": 27,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
@@ -226,16 +226,15 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3628,
-      "checkedAt": "2026-12-27T19:59:08.421Z"
+      "jobCount": 3620,
+      "checkedAt": "2026-12-27T23:28:34.650Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-27T20:00:40.178Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-27T23:28:34.009Z"
     },
     {
       "company": "Uber",
