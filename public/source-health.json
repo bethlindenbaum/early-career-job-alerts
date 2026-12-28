@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T11:12:47.572Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-28T21:32:00.184Z",
+  "healthy": 26,
+  "errors": 10,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 173,
-      "checkedAt": "2026-12-28T11:11:01.988Z"
+      "jobCount": 171,
+      "checkedAt": "2026-12-28T21:30:09.510Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -35,17 +35,16 @@
     {
       "company": "Cisco",
       "type": "workday",
-      "status": "error",
-      "message": "Cisco: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-28T11:12:46.948Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-28T21:30:08.603Z"
     },
     {
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 540,
-      "checkedAt": "2026-12-28T11:11:02.834Z"
+      "jobCount": 536,
+      "checkedAt": "2026-12-28T21:30:09.504Z"
     },
     {
       "company": "Comcast",
@@ -67,8 +66,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 716,
-      "checkedAt": "2026-12-28T11:11:02.649Z"
+      "jobCount": 710,
+      "checkedAt": "2026-12-28T21:30:09.280Z"
     },
     {
       "company": "Datadog",
@@ -81,8 +80,8 @@
       "company": "Dropbox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 82,
-      "checkedAt": "2026-12-23T20:13:30.905Z"
+      "jobCount": 84,
+      "checkedAt": "2026-12-28T21:30:08.405Z"
     },
     {
       "company": "Epic Games",
@@ -131,8 +130,8 @@
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 152,
-      "checkedAt": "2026-12-28T11:11:02.186Z"
+      "jobCount": 148,
+      "checkedAt": "2026-12-28T21:30:08.588Z"
     },
     {
       "company": "Medtronic",
@@ -161,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 440,
-      "checkedAt": "2026-12-28T11:11:02.490Z"
+      "jobCount": 436,
+      "checkedAt": "2026-12-28T21:30:09.014Z"
     },
     {
       "company": "Nintendo",
@@ -189,16 +188,17 @@
     {
       "company": "NVIDIA",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-28T11:11:03.152Z"
+      "status": "error",
+      "message": "NVIDIA: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-28T21:32:00.097Z"
     },
     {
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 877,
-      "checkedAt": "2026-12-27T19:59:07.248Z"
+      "jobCount": 875,
+      "checkedAt": "2026-12-28T21:30:09.756Z"
     },
     {
       "company": "Palantir",
@@ -218,15 +218,15 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 254,
-      "checkedAt": "2026-12-25T22:09:46.240Z"
+      "jobCount": 252,
+      "checkedAt": "2026-12-28T21:30:08.707Z"
     },
     {
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3616,
-      "checkedAt": "2026-12-28T03:04:09.499Z"
+      "jobCount": 3627,
+      "checkedAt": "2026-12-28T21:30:10.912Z"
     },
     {
       "company": "Toyota",
@@ -247,8 +247,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 894,
-      "checkedAt": "2026-12-28T11:11:02.042Z"
+      "jobCount": 896,
+      "checkedAt": "2026-12-28T21:30:09.530Z"
     },
     {
       "company": "Visa",
@@ -260,9 +260,10 @@
     {
       "company": "Zapply Hardware & Systems Engineering",
       "type": "markdown",
-      "status": "healthy",
-      "jobCount": 100,
-      "checkedAt": "2026-11-04T22:45:36.021Z"
+      "status": "error",
+      "message": "Zapply Hardware & Systems Engineering: 503",
+      "jobCount": 0,
+      "checkedAt": "2026-12-28T21:32:00.097Z"
     }
   ]
 }
