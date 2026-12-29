@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T21:32:00.184Z",
-  "healthy": 26,
-  "errors": 10,
+  "checkedAt": "2026-12-29T03:55:58.434Z",
+  "healthy": 27,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 171,
-      "checkedAt": "2026-12-28T21:30:09.510Z"
+      "jobCount": 167,
+      "checkedAt": "2026-12-29T03:54:26.157Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -35,9 +35,10 @@
     {
       "company": "Cisco",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-28T21:30:08.603Z"
+      "status": "error",
+      "message": "Cisco: 429",
+      "jobCount": 0,
+      "checkedAt": "2026-12-29T03:55:58.340Z"
     },
     {
       "company": "Cloudflare",
@@ -66,8 +67,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 710,
-      "checkedAt": "2026-12-28T21:30:09.280Z"
+      "jobCount": 699,
+      "checkedAt": "2026-12-29T03:54:26.908Z"
     },
     {
       "company": "Datadog",
@@ -101,8 +102,8 @@
       "company": "IMC Trading",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 139,
-      "checkedAt": "2026-12-28T11:11:02.084Z"
+      "jobCount": 140,
+      "checkedAt": "2026-12-29T03:54:26.091Z"
     },
     {
       "company": "Jane Street",
@@ -130,8 +131,8 @@
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 148,
-      "checkedAt": "2026-12-28T21:30:08.588Z"
+      "jobCount": 149,
+      "checkedAt": "2026-12-29T03:54:26.232Z"
     },
     {
       "company": "Medtronic",
@@ -197,8 +198,8 @@
       "company": "OpenAI",
       "type": "ashby",
       "status": "healthy",
-      "jobCount": 875,
-      "checkedAt": "2026-12-28T21:30:09.756Z"
+      "jobCount": 874,
+      "checkedAt": "2026-12-29T03:54:27.338Z"
     },
     {
       "company": "Palantir",
@@ -225,16 +226,15 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3627,
-      "checkedAt": "2026-12-28T21:30:10.912Z"
+      "jobCount": 3628,
+      "checkedAt": "2026-12-29T03:54:28.335Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-28T11:12:46.948Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-29T03:54:26.678Z"
     },
     {
       "company": "Uber",
@@ -247,8 +247,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 896,
-      "checkedAt": "2026-12-28T21:30:09.530Z"
+      "jobCount": 895,
+      "checkedAt": "2026-12-29T03:54:26.040Z"
     },
     {
       "company": "Visa",
@@ -260,10 +260,9 @@
     {
       "company": "Zapply Hardware & Systems Engineering",
       "type": "markdown",
-      "status": "error",
-      "message": "Zapply Hardware & Systems Engineering: 503",
-      "jobCount": 0,
-      "checkedAt": "2026-12-28T21:32:00.097Z"
+      "status": "healthy",
+      "jobCount": 100,
+      "checkedAt": "2026-12-29T03:54:26.097Z"
     }
   ]
 }
