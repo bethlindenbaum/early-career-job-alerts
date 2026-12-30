@@ -1,6 +1,22 @@
 {
   "jobs": [
     {
+      "externalId": "applyguy-custom:amazon:8eaec73a03631dc10fc9",
+      "company": "Amazon",
+      "title": "Software Development Engineer I",
+      "location": "Seattle, WA",
+      "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
+      "description": "Entry Level entry_level",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-11-03",
+      "source": "ApplyGuy 2027 feed",
+      "earlyCareer": true,
+      "id": "1f2e18b4-53ef-4f92-8547-79070ba72ccb",
+      "status": "review",
+      "discoveredAt": "2026-12-30T21:26:28.546Z"
+    },
+    {
       "externalId": "markdown-225570da220d3515ca787dd83f4805cbed99f67e",
       "company": "Intel",
       "title": "Design Verification Engineer",
@@ -11358,7 +11374,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-26T08:43:07.788Z",
+  "lastScanAt": "2026-12-30T21:26:28.586Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,

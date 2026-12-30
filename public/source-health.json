@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-30T15:13:06.002Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2026-12-30T21:26:28.743Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 160,
-      "checkedAt": "2026-12-30T15:11:15.545Z"
+      "jobCount": 164,
+      "checkedAt": "2026-12-30T21:24:52.948Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -44,16 +44,15 @@
       "company": "Cloudflare",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 535,
-      "checkedAt": "2026-12-30T15:11:16.122Z"
+      "jobCount": 534,
+      "checkedAt": "2026-12-30T21:24:53.436Z"
     },
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-30T00:39:50.631Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2026-12-30T21:24:53.212Z"
     },
     {
       "company": "Cursor",
@@ -67,8 +66,8 @@
       "company": "Databricks",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 685,
-      "checkedAt": "2026-12-30T15:11:15.986Z"
+      "jobCount": 683,
+      "checkedAt": "2026-12-30T21:24:53.315Z"
     },
     {
       "company": "Datadog",
@@ -131,8 +130,8 @@
       "company": "Lyft",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 155,
-      "checkedAt": "2026-12-30T07:11:34.558Z"
+      "jobCount": 156,
+      "checkedAt": "2026-12-30T21:24:52.867Z"
     },
     {
       "company": "Medtronic",
@@ -161,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 430,
-      "checkedAt": "2026-12-30T15:11:15.870Z"
+      "jobCount": 432,
+      "checkedAt": "2026-12-30T21:24:53.207Z"
     },
     {
       "company": "Nintendo",
@@ -219,15 +218,15 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 254,
-      "checkedAt": "2026-12-30T15:11:15.786Z"
+      "jobCount": 251,
+      "checkedAt": "2026-12-30T21:24:53.042Z"
     },
     {
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3632,
-      "checkedAt": "2026-12-30T15:11:17.133Z"
+      "jobCount": 3633,
+      "checkedAt": "2026-12-30T21:24:54.474Z"
     },
     {
       "company": "Toyota",
@@ -247,8 +246,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 901,
-      "checkedAt": "2026-12-30T07:11:34.412Z"
+      "jobCount": 898,
+      "checkedAt": "2026-12-30T21:24:53.058Z"
     },
     {
       "company": "Visa",
