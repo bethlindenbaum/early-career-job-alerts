@@ -1,6 +1,23 @@
 {
   "jobs": [
     {
+      "externalId": "markdown-e8993acd21e571c4338d8c8621c747bba771ee57",
+      "company": "SpaceX",
+      "title": "AI Software Engineer, Vehicle Engineering",
+      "location": "Hawthorne, CA",
+      "url": "https://go.vansh.nyc/BJ?s=A",
+      "description": "",
+      "salary": "",
+      "skills": [],
+      "postedAt": "2026-12-31T22:15:30.704Z",
+      "source": "Vansh New Grad 2027",
+      "earlyCareer": true,
+      "experienceCheck": true,
+      "id": "66b0fd91-a448-47d8-b444-ff6c4ebaa189",
+      "status": "review",
+      "discoveredAt": "2026-12-31T22:17:09.528Z"
+    },
+    {
       "externalId": "applyguy-custom:amazon:8eaec73a03631dc10fc9",
       "company": "Amazon",
       "title": "Software Development Engineer I",
@@ -11374,7 +11391,7 @@
       "discoveredAt": "2026-08-18T18:03:53.356Z"
     }
   ],
-  "lastScanAt": "2026-12-30T21:26:28.586Z",
+  "lastScanAt": "2026-12-31T22:17:09.564Z",
   "lastDigestAt": "2026-12-05T23:21:16.966Z",
   "delivery": {
     "smsConfigured": true,
