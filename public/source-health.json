@@ -1,21 +1,22 @@
 {
-  "checkedAt": "2027-01-01T18:15:56.693Z",
-  "healthy": 28,
-  "errors": 8,
+  "checkedAt": "2027-01-01T23:40:05.601Z",
+  "healthy": 27,
+  "errors": 9,
   "sources": [
     {
       "company": "Adobe",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2027-01-01T18:14:28.089Z"
+      "status": "error",
+      "message": "Adobe: 429",
+      "jobCount": 0,
+      "checkedAt": "2027-01-01T23:40:05.400Z"
     },
     {
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 160,
-      "checkedAt": "2027-01-01T18:14:27.377Z"
+      "jobCount": 156,
+      "checkedAt": "2027-01-01T23:38:32.197Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -49,10 +50,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2027-01-01T18:15:56.581Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2027-01-01T23:38:32.587Z"
     },
     {
       "company": "Cursor",
@@ -218,8 +218,8 @@
       "company": "Roblox",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 251,
-      "checkedAt": "2026-12-31T08:37:43.065Z"
+      "jobCount": 247,
+      "checkedAt": "2027-01-01T23:38:32.461Z"
     },
     {
       "company": "SpaceX",
@@ -231,9 +231,10 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2027-01-01T10:16:35.721Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2027-01-01T23:40:05.400Z"
     },
     {
       "company": "Uber",
@@ -246,8 +247,8 @@
       "company": "Vansh New Grad 2027",
       "type": "markdown",
       "status": "healthy",
-      "jobCount": 896,
-      "checkedAt": "2027-01-01T18:14:27.529Z"
+      "jobCount": 897,
+      "checkedAt": "2027-01-01T23:38:32.321Z"
     },
     {
       "company": "Visa",
