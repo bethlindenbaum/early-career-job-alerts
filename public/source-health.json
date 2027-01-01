@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-31T22:17:09.879Z",
-  "healthy": 27,
-  "errors": 9,
+  "checkedAt": "2027-01-01T02:46:19.343Z",
+  "healthy": 28,
+  "errors": 8,
   "sources": [
     {
       "company": "Adobe",
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 160,
-      "checkedAt": "2026-12-31T22:15:30.687Z"
+      "jobCount": 159,
+      "checkedAt": "2027-01-01T02:44:41.341Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,10 +50,9 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "error",
-      "message": "Comcast: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-31T22:17:09.564Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2027-01-01T02:44:41.421Z"
     },
     {
       "company": "Cursor",
@@ -137,10 +136,9 @@
     {
       "company": "Medtronic",
       "type": "workday",
-      "status": "error",
-      "message": "Medtronic: 429",
-      "jobCount": 0,
-      "checkedAt": "2026-12-27T08:41:32.708Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2027-01-01T02:44:42.782Z"
     },
     {
       "company": "MetLife",
@@ -226,15 +224,16 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3653,
-      "checkedAt": "2026-12-31T22:15:32.881Z"
+      "jobCount": 3652,
+      "checkedAt": "2027-01-01T02:44:42.777Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2026-12-31T16:42:36.635Z"
+      "status": "error",
+      "message": "Toyota: 429",
+      "jobCount": 0,
+      "checkedAt": "2027-01-01T02:46:19.245Z"
     },
     {
       "company": "Uber",
