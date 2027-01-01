@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T02:46:19.343Z",
+  "checkedAt": "2027-01-01T10:18:11.068Z",
   "healthy": 28,
   "errors": 8,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 159,
-      "checkedAt": "2027-01-01T02:44:41.341Z"
+      "jobCount": 161,
+      "checkedAt": "2027-01-01T10:16:34.861Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -136,9 +136,10 @@
     {
       "company": "Medtronic",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2027-01-01T02:44:42.782Z"
+      "status": "error",
+      "message": "Medtronic: 429",
+      "jobCount": 0,
+      "checkedAt": "2027-01-01T10:18:10.569Z"
     },
     {
       "company": "MetLife",
@@ -159,8 +160,8 @@
       "company": "MongoDB",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 427,
-      "checkedAt": "2026-12-31T22:15:31.071Z"
+      "jobCount": 426,
+      "checkedAt": "2027-01-01T10:16:35.414Z"
     },
     {
       "company": "Nintendo",
@@ -230,10 +231,9 @@
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2027-01-01T02:46:19.245Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2027-01-01T10:16:35.721Z"
     },
     {
       "company": "Uber",
