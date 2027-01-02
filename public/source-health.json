@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T23:40:05.601Z",
+  "checkedAt": "2027-01-02T03:42:11.351Z",
   "healthy": 27,
   "errors": 9,
   "sources": [
@@ -15,8 +15,8 @@
       "company": "ApplyGuy 2027 New Grad Jobs",
       "type": "applyguy",
       "status": "healthy",
-      "jobCount": 156,
-      "checkedAt": "2027-01-01T23:38:32.197Z"
+      "jobCount": 154,
+      "checkedAt": "2027-01-02T03:40:31.291Z"
     },
     {
       "company": "Aquatic Capital Management",
@@ -50,9 +50,10 @@
     {
       "company": "Comcast",
       "type": "workday",
-      "status": "healthy",
-      "jobCount": 20,
-      "checkedAt": "2027-01-01T23:38:32.587Z"
+      "status": "error",
+      "message": "Comcast: 429",
+      "jobCount": 0,
+      "checkedAt": "2027-01-02T03:42:11.216Z"
     },
     {
       "company": "Cursor",
@@ -225,16 +226,15 @@
       "company": "SpaceX",
       "type": "greenhouse",
       "status": "healthy",
-      "jobCount": 3652,
-      "checkedAt": "2027-01-01T02:44:42.777Z"
+      "jobCount": 3647,
+      "checkedAt": "2027-01-02T03:40:33.128Z"
     },
     {
       "company": "Toyota",
       "type": "workday",
-      "status": "error",
-      "message": "Toyota: 429",
-      "jobCount": 0,
-      "checkedAt": "2027-01-01T23:40:05.400Z"
+      "status": "healthy",
+      "jobCount": 20,
+      "checkedAt": "2027-01-02T03:40:32.078Z"
     },
     {
       "company": "Uber",
